@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "eatcue": {
+      "type": "http",
+      "url": "https://eatcue.app/mcp"
+    }
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "name": "eatcue",
+  "version": "1.0.0",
+  "description": "EatCue for Grok: find restaurants that trusted YouTube food creators actually visited on camera. Search a city or a spot by cuisine and price, see which places several creators agree on, and open each creator's video at the exact tasting moment with their recommended dishes and warnings. Read-only, no sign-in.",
+  "author": {
+    "name": "EatCue",
+    "url": "https://eatcue.app"
+  },
+  "homepage": "https://eatcue.app",
+  "license": "MIT",
+  "keywords": ["eatcue", "eatcue food map", "eatcue restaurants", "eatcue youtube food creators"],
+  "logo": "assets/logo.svg"
+}
